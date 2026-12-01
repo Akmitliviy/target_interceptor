@@ -1,4 +1,5 @@
-FROM px4io/px4-dev:v1.18.0 AS build
+ARG PX4_REVISION_TAG
+FROM px4io/px4-dev:$PX4_REVISION_TAG AS build
 ARG PX4_REVISION_TAG
 
 WORKDIR /source
